@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Credit - CREDIDEBI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Credit Transactions</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="credit.html">Credit</a>
+    <a href="debit.html">Debit</a>
+    <a href="voice.html">Voice Input</a>
+    <a href="ocr.html">OCR Camera</a>
+  </nav>
+  <main>
+    <section>
+      <form id="credit-form">
+        <input type="number" id="credit-amount" placeholder="Amount" required>
+        <input type="text" id="credit-source" placeholder="Source" required>
+        <label>Date:</label>
+        <input type="date" id="credit-date" required>
+        <label>Due Date:</label>
+        <input type="date" id="credit-due" required>
+        <button type="submit">Add Credit</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Amount</th>
+            <th>Source</th>
+            <th>Date</th>
+            <th>Due Date</th>
+          </tr>
+        </thead>
+        <tbody id="credit-table-body"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="credit.js"></script>
+</body>
+</html>
